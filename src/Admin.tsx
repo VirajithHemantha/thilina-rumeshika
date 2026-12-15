@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Link2, Copy, Check, MessageSquareText } from 'lucide-react';
+import { Link2, Copy, Check, MessageSquareText, Send } from 'lucide-react';
 import { PREFIXES, encodeGuest } from './guestLink';
 
-const COUPLE_SIGNATURE = 'දනුක සහ නිපුනි';
+const COUPLE_SIGNATURE = 'තිළිණ සහ රුමේෂිකා';
 
 const buildMessage = (guestName: string, prefix: string, url: string) =>
   `ආදරණීය ${guestName} ${prefix} ❤️
@@ -126,6 +126,15 @@ export default function Admin() {
                   {copied === 'message' ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                   {copied === 'message' ? 'Copied!' : 'Copy Full Message'}
                 </button>
+                <a
+                  href={`https://wa.me/?text=${encodeURIComponent(generated.message)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-3 font-semibold text-white shadow-[0_10px_20px_-12px_rgba(18,140,70,0.7)] transition-transform hover:-translate-y-0.5 sm:col-span-2"
+                >
+                  <Send className="h-4 w-4" />
+                  Share on WhatsApp
+                </a>
               </div>
             </div>
           )}
