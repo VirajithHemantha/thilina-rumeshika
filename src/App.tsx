@@ -13,7 +13,7 @@ const INVITATION = {
   family: {
     brideFather: "M.D. පේමරත්න මහතා සහ",
     brideMother: "G.H. දයානි චම්පිකා මහත්මියගේ ආදරණීය දියණිය",
-    groomFather: "අභාවප්‍රාප්ත සිරිමල් නන්දන වීරක්කොඩි මහතා සහ",
+    groomFather: "සිරිමල් නන්දන වීරක්කොඩි මහතා සහ",
     groomMother: "විතානගේ රේණුකා දමයන්ති මහත්මියගේ ආදරණීය පුත්",
   },
   date: {
@@ -30,10 +30,10 @@ const INVITATION = {
   },
   venue: {
     name: "Senanayake Reception Hall",
-    city: "Horana",
+    city: "Yala",
     nameSinhala: "සේනානායක රිසෙප්ෂන් ශාලාව",
-    addressSinhala: "හොරණ.",
-    mapQuery: "Senanayake Reception Hall, Horana, Sri Lanka",
+    addressSinhala: "යාල.",
+    mapQuery: "Senanayake Reception Hall, Yala, Sri Lanka",
     googleMapsLink: "https://maps.app.goo.gl/SMkAmqkM6WyDTxxk7",
   },
 
@@ -420,7 +420,7 @@ export default function WeddingInvitation() {
                       විවාහ ආරාධනයයි
                     </h2>
                     <p className="text-xl md:text-2xl text-white tracking-[0.2em] md:tracking-[0.3em] drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] mt-4">
-                      {INVITATION.couple.bride} සහ {INVITATION.couple.groom}
+                      {INVITATION.couple.groom} සහ {INVITATION.couple.bride}
                     </p>
                   </motion.div>
 
@@ -483,7 +483,7 @@ export default function WeddingInvitation() {
                       transition={{ duration: 2, delay: 1.2 }}
                       className="text-4xl md:text-6xl text-white tracking-[0.2em] font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-center leading-normal whitespace-nowrap"
                     >
-                      {INVITATION.couple.bride} <span className="text-3xl md:text-5xl opacity-90 italic mx-1 md:mx-3">&</span> {INVITATION.couple.groom}
+                      {INVITATION.couple.groom} <span className="text-3xl md:text-5xl opacity-90 italic mx-1 md:mx-3">&</span> {INVITATION.couple.bride}
                     </motion.p>
                   </div>
                 </motion.div>
@@ -606,7 +606,7 @@ export default function WeddingInvitation() {
                       transition={{ delay: 0.3, duration: 0.9 }}
                       className="mt-6 text-6xl sm:text-7xl font-bold leading-[1.15] bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent"
                     >
-                      {INVITATION.couple.bride}
+                      {INVITATION.couple.groom}
                     </motion.h1>
 
                     <div className="my-3 flex items-center justify-center gap-4" aria-hidden="true">
@@ -621,7 +621,7 @@ export default function WeddingInvitation() {
                       transition={{ delay: 0.5, duration: 0.9 }}
                       className="text-6xl sm:text-7xl font-bold leading-[1.15] bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent"
                     >
-                      {INVITATION.couple.groom}
+                      {INVITATION.couple.bride}
                     </motion.h1>
 
                     <motion.div
@@ -684,7 +684,7 @@ export default function WeddingInvitation() {
                     />
                     <img
                       src="/Traditional_Wedding_Couple_Portrait-removebg-preview.png"
-                      alt={`${INVITATION.couple.bride} සහ ${INVITATION.couple.groom}`}
+                      alt={`${INVITATION.couple.groom} සහ ${INVITATION.couple.bride}`}
                       className="relative h-72 md:h-96 w-auto object-contain"
                     />
                   </motion.div>
@@ -707,14 +707,15 @@ export default function WeddingInvitation() {
                           </div>
                         </div>,
 
-                        <div key="bride" className="mt-8 flex flex-col items-center">
+                        <div key="groom" className="mt-8 flex flex-col items-center">
                           <p className="text-[#6b5a40]">
-                            {INVITATION.family.brideFather}
+                            {INVITATION.family.groomFather}
                             <br />
-                            {INVITATION.family.brideMother}
+                            {INVITATION.family.groomMother}
                           </p>
                           <h3 className="mt-3 text-[2rem] md:text-[2.6rem] font-bold leading-tight bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
-                            {INVITATION.couple.brideFull}
+                            {INVITATION.couple.groomFull}
+                          <p className="mt-3 text-lg italic tracking-[0.3em] text-[#8a7a60]">සමඟ</p>
                           </h3>
                         </div>,
 
@@ -726,16 +727,15 @@ export default function WeddingInvitation() {
                           <div className="h-px w-16 bg-gradient-to-l from-transparent to-[#b98a2f]/70" />
                         </div>,
 
-                        <div key="groom" className="flex flex-col items-center">
+                        <div key="bride" className="flex flex-col items-center">
                           <p className="text-[#6b5a40]">
-                            {INVITATION.family.groomFather}
+                            {INVITATION.family.brideFather}
                             <br />
-                            {INVITATION.family.groomMother}
+                            {INVITATION.family.brideMother}
                           </p>
                           <h3 className="mt-3 text-[2rem] md:text-[2.6rem] font-bold leading-tight bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
-                            {INVITATION.couple.groomFull}
+                            {INVITATION.couple.brideFull}
                           </h3>
-                          <p className="mt-3 text-lg italic tracking-[0.3em] text-[#8a7a60]">සමඟ</p>
                         </div>,
 
                         <div key="invite" className="mt-8 w-full rounded-2xl border border-dashed border-[#b98a2f]/45 bg-[#b98a2f]/[0.06] px-5 py-6 md:px-8 flex flex-col items-center">
@@ -797,7 +797,13 @@ export default function WeddingInvitation() {
                             icon: Clock,
                             latin: "Time",
                             label: "වේලාව",
-                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.ceremonyStart}ට`,
+                            value: `${INVITATION.time.welcome} සිට ${INVITATION.time.ceremonyEnd} දක්වා`,
+                          },
+                          {
+                            icon: Heart,
+                            latin: "Poruwa Ceremony",
+                            label: "පෝරුව චාරිත්‍රය",
+                            value: `${INVITATION.time.ceremonyStart}ට`,
                           },
                           {
                             icon: MapPin,
@@ -1190,7 +1196,7 @@ export default function WeddingInvitation() {
 
                 <div className="mx-auto mt-10 inline-flex flex-col items-center rounded-[90px_90px_18px_18px] border border-[#d8b45f]/35 bg-[#d8b45f]/[0.06] px-10 pt-8 pb-6">
                   <p className="flex items-center text-[1.6rem] md:text-[2rem] font-bold text-[#f3dfa6] leading-tight">
-                    {INVITATION.couple.bride}
+                    {INVITATION.couple.groom}
                     <motion.span
                       animate={{ scale: [1, 1.15, 1] }}
                       transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
@@ -1199,7 +1205,7 @@ export default function WeddingInvitation() {
                     >
                       <Heart className="w-5 h-5 md:w-6 md:h-6 text-[#d8b45f] fill-[#d8b45f]" />
                     </motion.span>
-                    {INVITATION.couple.groom}
+                    {INVITATION.couple.bride}
                   </p>
                   <span className="my-3 h-px w-10 bg-[#d8b45f]/60" aria-hidden="true" />
                   <p className="countdown-number tracking-[0.3em] text-sm text-[#d8b45f]">
