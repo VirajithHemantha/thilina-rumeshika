@@ -7,8 +7,8 @@ const INVITATION = {
   couple: {
     bride: "රුමේෂිකා",
     groom: "තිළිණ",
-    brideFull: "රුමේෂිකා සඳරුවනි",
-    groomFull: "තිළිණ මදුශාන්",
+    brideFull: "රුමේෂිකා ",
+    groomFull: "තිළිණ",
   },
   family: {
     brideFather: "M.D. පේමරත්න මහතා සහ",
