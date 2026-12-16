@@ -189,7 +189,7 @@ function CountdownTimer() {
               </AnimatePresence>
             </div>
             <span className="my-2 h-px w-7 bg-[#d8b45f]" aria-hidden="true" />
-            <span className="text-[0.72rem] font-semibold text-[#8a7a60]">{stat.label}</span>
+            <span className="sinhala-safe text-[0.8rem] font-bold tracking-normal text-[#8a7a60]">{stat.label}</span>
           </motion.div>
         );
       })}
@@ -481,7 +481,7 @@ export default function WeddingInvitation() {
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 2, delay: 1.2 }}
-                      className="text-4xl md:text-6xl text-white tracking-[0.2em] font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-center leading-normal whitespace-nowrap"
+                      className="text-4xl md:text-6xl text-white tracking-normal font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-center leading-normal whitespace-nowrap"
                     >
                       {INVITATION.couple.groom} <span className="text-3xl md:text-5xl opacity-90 italic mx-1 md:mx-3">&</span> {INVITATION.couple.bride}
                     </motion.p>
@@ -492,7 +492,7 @@ export default function WeddingInvitation() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   onClick={() => setIsOpened(true)}
-                  className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-xs tracking-[0.35em] rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
+                  className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-sm tracking-normal sinhala-safe rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
                 >
                   ආරාධනයට ිවිසෙන්න
                 </motion.button>
@@ -1282,6 +1282,12 @@ export default function WeddingInvitation() {
 
             .dl-manel-bold .countdown-number {
               font-family: 'Playfair Display', Georgia, serif !important;
+            }
+
+            .sinhala-safe,
+            .dl-manel-bold .sinhala-safe {
+              font-family: 'Noto Sans Sinhala', 'Abhaya Libre', sans-serif !important;
+              letter-spacing: 0 !important;
             }
 
             .dl-manel-bold .label-latin {
