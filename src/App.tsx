@@ -155,9 +155,9 @@ function CountdownTimer() {
 
   const stats = [
     { label: "දින", value: days },
-    { label: "පැය", value: hours },
+    { label: "ැය", value: hours },
     { label: "මිනිත්තු", value: minutes },
-    { label: "තත්පර", value: seconds },
+    { label: "තත්ර", value: seconds },
   ];
 
   return (
@@ -220,7 +220,7 @@ function Gallery() {
             සුන්දර මතක
           </h2>
           <p className="text-[#c5a059]/70 text-sm md:text-base tracking-[0.3em] font-medium max-w-2xl mx-auto pt-2 leading-loose">
-            අපගේ ආදර කතාවේ සුන්දරතම මොහොතක් ඔබ සමඟ බෙදා ගැනීමට අප සතුටින් බලා සිටිමු.
+            අගේ ආදර කතාවේ සුන්දරතම මොහොතක් ඔබ සමඟ බෙදා ගැනීමට අ සතුටින් බලා සිටිමු.
           </p>
         </motion.div>
 
@@ -494,7 +494,7 @@ export default function WeddingInvitation() {
                   onClick={() => setIsOpened(true)}
                   className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-xs tracking-[0.35em] rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
                 >
-                  ආරාධනයට පිවිසෙන්න
+                  ආරාධනයට ිවිසෙන්න
                 </motion.button>
               </>
             )}
@@ -638,7 +638,7 @@ export default function WeddingInvitation() {
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
                       </div>
                       <p className="mt-5 max-w-[30ch] text-sm md:text-base leading-relaxed text-[#8a7a60]">
-                        අපගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
+                        අගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
                       </p>
                     </motion.div>
                   </div>
@@ -739,7 +739,7 @@ export default function WeddingInvitation() {
                         </div>,
 
                         <div key="invite" className="mt-8 w-full rounded-2xl border border-dashed border-[#b98a2f]/45 bg-[#b98a2f]/[0.06] px-5 py-6 md:px-8 flex flex-col items-center">
-                          <p className="text-[#6b5a40]">අතිනත ගැනීමේ ප්‍රීති නිමිත්තෙන්</p>
+                          <p className="text-[#6b5a40]">අතිනත ගැනීමේ ප්‍රීතිය නිමිත්තෙන්</p>
                           {decodedGuest ? (
                             <>
                               <p className="mt-4 text-[#8a7a60]">ආදරණීය</p>
