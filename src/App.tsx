@@ -155,9 +155,9 @@ function CountdownTimer() {
 
   const stats = [
     { label: "දින", value: days },
-    { label: "ැය", value: hours },
+    { label: "පැය", value: hours },
     { label: "මිනිත්තු", value: minutes },
-    { label: "තත්ර", value: seconds },
+    { label: "තත්පර", value: seconds },
   ];
 
   return (
@@ -220,7 +220,7 @@ function Gallery() {
             සුන්දර මතක
           </h2>
           <p className="text-[#c5a059]/70 text-sm md:text-base tracking-[0.3em] font-medium max-w-2xl mx-auto pt-2 leading-loose">
-            අගේ ආදර කතාවේ සුන්දරතම මොහොතක් ඔබ සමඟ බෙදා ගැනීමට අ සතුටින් බලා සිටිමු.
+            අපගේ ආදර කතාවේ සුන්දරතම මොහොතක් ඔබ සමඟ බෙදා ගැනීමට අප සතුටින් බලා සිටිමු.
           </p>
         </motion.div>
 
@@ -494,7 +494,7 @@ export default function WeddingInvitation() {
                   onClick={() => setIsOpened(true)}
                   className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-sm tracking-normal sinhala-safe rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
                 >
-                  ආරාධනයට ිවිසෙන්න
+                  ආරාධනයට පිවිසෙන්න
                 </motion.button>
               </>
             )}
@@ -638,7 +638,7 @@ export default function WeddingInvitation() {
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
                       </div>
                       <p className="mt-5 max-w-[30ch] text-sm md:text-base leading-relaxed text-[#8a7a60]">
-                        අගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
+                        අපගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
                       </p>
                     </motion.div>
                   </div>
